@@ -1,0 +1,1 @@
+Rules the team follows for branches, commits, variables, classes, files, APIs, database fields, GitHub issues, and possibly agent names. This keeps a large team consistent.
