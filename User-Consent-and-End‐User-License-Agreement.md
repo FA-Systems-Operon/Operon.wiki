@@ -1,0 +1,1 @@
+Refer to page 17 of 490 intro slide : https://docs.google.com/presentation/d/1r0E6IzxVvahG4yhYPdb61JAhgBrtid3LHkjvXE87kSQ/edit?slide=id.p#slide=id.p
