@@ -1,0 +1,1 @@
+Technologies and services used to build and operate the project: languages, frameworks, databases, Docker, GitHub Actions, AI providers, testing tools, hosting, etc. Explain why major choices were made.
