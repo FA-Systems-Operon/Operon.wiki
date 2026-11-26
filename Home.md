@@ -7,3 +7,12 @@ Developed in collaboration with FA Systems Technologies Inc., the project aims t
 Rather than operating autonomously, Operon generates evidence-backed drafts and recommendations that authorized users can review, edit, and approve. Its central principle is to combine AI-assisted productivity with human accountability.
 
 Please navigate through the wiki by using the sidebar to the right!
+
+
+***
+
+## Grades
+
+[Grades](https://liveconcordia.sharepoint.com/:f:/t/SOEN490CapstoneF26-W27/IgAYKGKn5_IjR5OI6XGrfl4HAfAw0M6STHaMFqdIp9MXxf0?e=x1WHC2)
+
+You need to log in using your Concordia credentials.
